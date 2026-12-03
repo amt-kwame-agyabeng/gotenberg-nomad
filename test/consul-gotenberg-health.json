@@ -1,0 +1,102 @@
+[
+    {
+        "Node": {
+            "ID": "0d52b4b1-2c83-11bf-f1b7-5493dd4e10fb",
+            "Node": "KWAMZZY",
+            "Address": "127.0.0.1",
+            "Datacenter": "dc1",
+            "TaggedAddresses": {
+                "lan": "127.0.0.1",
+                "lan_ipv4": "127.0.0.1",
+                "wan": "127.0.0.1",
+                "wan_ipv4": "127.0.0.1"
+            },
+            "Meta": {
+                "consul-network-segment": "",
+                "consul-version": "2.1.0"
+            },
+            "CreateIndex": 15,
+            "ModifyIndex": 16
+        },
+        "Service": {
+            "ID": "_nomad-task-5d252099-869a-c0bf-edac-bd876befbdf6-group-gotenberg-gotenberg-http",
+            "Service": "gotenberg",
+            "Tags": [
+                "pdf",
+                "document-conversion",
+                "http"
+            ],
+            "Address": "127.0.0.1",
+            "TaggedAddresses": {
+                "lan_ipv4": {
+                    "Address": "127.0.0.1",
+                    "Port": 23501
+                },
+                "wan_ipv4": {
+                    "Address": "127.0.0.1",
+                    "Port": 23501
+                }
+            },
+            "Meta": {
+                "external-source": "nomad"
+            },
+            "Port": 23501,
+            "Weights": {
+                "Passing": 1,
+                "Warning": 1
+            },
+            "EnableTagOverride": false,
+            "Proxy": {
+                "Mode": "",
+                "MeshGateway": {},
+                "Expose": {}
+            },
+            "Connect": {},
+            "PeerName": "",
+            "CreateIndex": 227,
+            "ModifyIndex": 227
+        },
+        "Checks": [
+            {
+                "Node": "KWAMZZY",
+                "CheckID": "serfHealth",
+                "Name": "Serf Health Status",
+                "Status": "passing",
+                "Notes": "",
+                "Output": "Agent alive and reachable",
+                "ServiceID": "",
+                "ServiceName": "",
+                "ServiceTags": [],
+                "Type": "",
+                "Interval": "",
+                "Timeout": "",
+                "ExposedPort": 0,
+                "Definition": {},
+                "CreateIndex": 15,
+                "ModifyIndex": 15
+            },
+            {
+                "Node": "KWAMZZY",
+                "CheckID": "_nomad-check-0de72894ae6e25a3939862f2e66f0dbad156694e",
+                "Name": "gotenberg-http-health",
+                "Status": "passing",
+                "Notes": "",
+                "Output": "HTTP GET http://127.0.0.1:23501/health: 200 OK Output: {\"status\":\"up\",\"details\":{\"chromium\":{\"status\":\"up\",\"timestamp\":\"2026-12-02T13:36:51.164116142Z\"},\"libreoffice\":{\"status\":\"up\",\"timestamp\":\"2026-12-02T13:36:51.16159334Z\"}}}",
+                "ServiceID": "_nomad-task-5d252099-869a-c0bf-edac-bd876befbdf6-group-gotenberg-gotenberg-http",
+                "ServiceName": "gotenberg",
+                "ServiceTags": [
+                    "pdf",
+                    "document-conversion",
+                    "http"
+                ],
+                "Type": "http",
+                "Interval": "15s",
+                "Timeout": "5s",
+                "ExposedPort": 0,
+                "Definition": {},
+                "CreateIndex": 227,
+                "ModifyIndex": 324
+            }
+        ]
+    }
+]
