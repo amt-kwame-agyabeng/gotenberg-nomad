@@ -178,19 +178,37 @@ The MIT License permits use, copying, modification, and distribution, including 
 
 See the upstream license for the complete terms.
 
-## Evidence
+## Screenshots and Evidence
 
-Screenshots and test artifacts are included in this repository.
+The following screenshots demonstrate the deployment, service health, successful PDF conversion, and resource usage.
 
-| Evidence | File |
-|---|---|
-| Consul service health | `screenshots/consul-gotenberg-health.png` |
-| Conversion request | `screenshots/gotenberg-conversion-terminal.png` |
-| Conversion result | `screenshots/gotenberg-conversion-result.png` |
-| Docker resource usage | `screenshots/gotenberg-docker-stats.png` |
-| Consul health response | `test/consul-gotenberg-health.json` |
-| Sample HTML | `test/index.html` |
-| Generated PDF | `test/gotenberg-test.pdf` |
+### Consul Service Health
+
+![Gotenberg service registered and healthy in Consul](screenshots/consul-gotenberg-health.png)
+
+### PDF Conversion Request
+
+The following screenshot shows the HTTP request sent to Gotenberg and the successful response.
+
+![Gotenberg HTML-to-PDF conversion request](screenshots/gotenberg-conversion-terminal.png)
+
+### Generated PDF
+
+The returned PDF was opened and inspected to verify the conversion result.
+
+![Generated PDF document](screenshots/gotenberg-conversion-result.png)
+
+### Resource Usage
+
+Docker resource statistics were captured during the conversion test.
+
+![Gotenberg Docker memory and CPU usage](screenshots/gotenberg-docker-stats.png)
+
+### Additional Test Artifacts
+
+- Consul health response: `test/consul-gotenberg-health.json`
+- Sample HTML input: `test/index.html`
+- Generated PDF: `test/gotenberg-test.pdf`
 
 ## Official References
 
